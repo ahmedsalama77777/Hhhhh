@@ -1,0 +1,20 @@
+{
+  "name": "mosaed-whatsapp-bot",
+  "version": "1.1.0",
+  "description": "مساعد - بوت واتساب ذكي وسريع جداً مناسب لاستضافة SnapDeploy (512MB RAM)",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "NODE_OPTIONS=\"--max-old-space-size=384\" node index.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.0.0",
+    "@whiskeysockets/baileys": "^7.0.0",
+    "dotenv": "^16.4.7",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: mosaed-whatsapp-bot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: WHATSAPP_NUMBER
+        value: "01032973995"
+      - key: ADMIN_PIN
+        generateValue: true
+      - key: PORT
+        value: "3000"
